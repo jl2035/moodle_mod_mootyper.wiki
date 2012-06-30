@@ -1,1 +1,3 @@
-Welcome to the moodle_mod_mootyper wiki!
+Welcome to the MooTyper wiki!
+
+MooTyper is a typing instructor Moodle extension.
