@@ -1,0 +1,1 @@
+Welcome to the moodle_mod_mootyper wiki!
