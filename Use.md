@@ -23,3 +23,4 @@
 <li><strong>Exam</strong><br>
 <p>Student only has to finish one exercise (that was picked by teacher, when he was setting up the activity) and when he's done, he's done with this activity. There's no required precision.</p>
 </ol>
+<a href="https://github.com/jl2035/moodle_mod_mootyper/wiki">Go Back</a>
