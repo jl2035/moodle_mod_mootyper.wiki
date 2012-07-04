@@ -1,0 +1,14 @@
+Plugin is registered for Moodle 2.2, but I guess it might work on earlier
+versions of Moodle. On the other hand I recommend you to have your Moodle
+installations up to date.
+
+You must copy (or extract) module files into the /mod/mootyper directory. 
+So for example index.php file must be located in
+
+<strong>[moodle_www_root]/mod/mootyper/index.php</strong>
+
+orherwise the module won't work. After you copied the files you have to
+go to Site Administration -> Notifications and click the Update button.
+
+For additional information about installing new plugins please visit:
+http://docs.moodle.org/22/en/Installing_plugins
