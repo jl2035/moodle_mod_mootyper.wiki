@@ -17,7 +17,7 @@
 <h3>Typing modes</h3>
 <ol>
 <li><strong>Lesson</strong><br>
-<p>Student have to type every exercise in the selected category(lesson). So when he's done with some exercise the system checks if he reached the required precision and in that case it moves him to the next exercise. When he finishes the last exercise in this category, hes done with this activity.</p></li>
+<p>Student have to type every exercise in the selected category(lesson). So when he's done with some exercise the system checks if he reached the required precision and in that case it moves him to the next exercise. If not he has to type this exercise again (until he reaches the required precision). When he finishes the last exercise in this category, hes done with this activity.</p></li>
 <li><strong>Exam</strong><br>
 <p>Student only has to finish one exercise (that was picked by teacher, when he was setting up the activity) and when he's done, he's done with this activity. There's no required precision.</p>
 </ol>
