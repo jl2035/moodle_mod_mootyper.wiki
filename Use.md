@@ -8,4 +8,7 @@
 <li>View grades and statistics</li>
 <li>Edit, remove, or add new lessons and exercises</li>
 </ol>
-<h3>Adding new activity</h3>
+<h3>Creating an activity</h3>
+<p>You have to have teacher permissions inside a course to add new typing activity. So click "Turn editing on" and than in a course "Add activity" and select "MooTyper". On the next step you only have to provide a name for this activity, other stuff is optional. Click "Save and return to the course".</p>
+<p>Now go inside the new activity because you have to set it up. Select a typing mode and a lesson. If you selected the Exam mode you also have to select which exercise will be the "exam". If you choose Lesson mode, than you have to provide the required precision (like 97%, 98% or 99%). There's also an option "Show keyboard". In most cases we want to show keyboard, this option is only for the situation when the teacher does not want students to see the keyboard during some exam.</p>
+<p>And that's it. The activity is prepared and students can now begin to type.</p>
