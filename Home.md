@@ -7,5 +7,3 @@ MooTyper is a typing instructor Moodle extension.
 <li><a href="https://github.com/jl2035/moodle_mod_mootyper/wiki/Use">Use</a></li>
 <li><a href="https://github.com/jl2035/moodle_mod_mootyper/wiki/Keyboard-layouts">Keyboard layouts</a></li>
 </ol>
-
-If anyone wants to help with this plugin, you are all welcome here on GitHub. 
