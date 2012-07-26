@@ -8,7 +8,8 @@ MooTyper is a typing instructor Moodle extension.
 <li><a href="https://github.com/jl2035/moodle_mod_mootyper/wiki/Keyboard-layouts">Keyboard layouts</a></li>
 </ol>
 
-<p>If you find MooTyper useful you can support the further development making a small donation. Here's the BitCoin address:</p>
+<p>If you find MooTyper useful you can support the further development making a small donation.</p>
+<p>Use this BitCoin address:</p>
 <strong>1EHY4bD2hwfeygfVCoah1JzVWgPNyHfk6s</strong>
 <p>...or the paypal button:</p>
 <form action="https://www.paypal.com/cgi-bin/webscr" method="post">
