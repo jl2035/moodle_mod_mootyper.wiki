@@ -10,6 +10,7 @@ MooTyper is a typing instructor Moodle extension.
 
 <p>If you find MooTyper useful you can support the further development making a small donation. Here's the BitCoin address:</p>
 <strong>1EHY4bD2hwfeygfVCoah1JzVWgPNyHfk6s</strong>
+<img src="https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif">
 <p>...and here's the paypal button:</p>
 <form action="https://www.paypal.com/cgi-bin/webscr" method="post">
 <input type="hidden" name="cmd" value="_s-xclick">
