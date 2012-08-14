@@ -7,5 +7,5 @@ MooTyper currently supports two keyboard layouts. English US and Slovenian:
 @    !    "    #    $    %    &    /   (   )   =    '    ?    *    +    -    _    .    :    ;    ,    <    ></p>
 
 <h3>Additional layouts</h3>
-<p>Additional keyboard layouts can also be implemented. Please check out the module package and my README.txt file. You have to create two files - [YourLayout].php and [YourLayout].js, both must have the same name except file extension. If you can do a small donation I can implement this for you.</p>
+<p>Additional keyboard layouts can also be implemented. You have to create two files - [YourLayout].php and [YourLayout].js, both must have the same name except file extension. Than change some javascript functions in [YourLayout].js file to fit your keyboard behavior. If you can do a small donation I can implement this for you. Contact me <a href="mailto:jaka.luthar@gmail.com">here</a></p>
 <a href="https://github.com/jl2035/moodle_mod_mootyper/wiki">Go Back</a>
