@@ -10,6 +10,9 @@
 <li>View grades and statistics</li>
 <li>Edit, remove, or add new lessons and exercises</li>
 </ol>
+<p>This video shows a quick introduction: http://www.youtube.com/watch?v=Twl-7CGrS0g<br>
+Thanks to <a href="http://www.marycooch.com" target="_blank">Mary Cooch</a>. 
+</p>
 <h3>Lessons and exercises</h3>
 <p>Typing lessons (or categories) and exercises are stored in the Moodle database. This is done when MooTyper is being installed. Exercises are organized in this lessons. We may also call them categories or you can have a lessons called something like "Test 01" ... in fact lesson name can be anything you want. So a lesson contains exercises, and a single exercise is allways a part of one lesson.</p>
 <h3>Creating an activity</h3>
