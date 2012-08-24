@@ -2,7 +2,10 @@
 <p>If you are not familiar with using Moodle please read some Moodle Docs about it. There's also a book about it online at<br><a href="http://docs.moodle.org/22/en/Using_Moodle_book" target="_blank">http://docs.moodle.org/22/en/Using_Moodle_book</a>.</p>
 <p>You may also check here: <a href="http://moodle.org/course/view.php?id=5" target="_blank">http://moodle.org/course/view.php?id=5</a></p>
 <h3>MooTyper</h3>
-<p>It is the activity module, which means that a MooTyper instance is a Moodle activity (inside a course). If you have successfully installed Moodle and MooTyper you may now begin. The module allows:
+<p>This video shows a quick introduction on how to use MooTyper: <a href="http://www.youtube.com/watch?v=Twl-7CGrS0g" target="_blank">http://www.youtube.com/watch?v=Twl-7CGrS0g</a><br>
+Thanks to <a href="http://www.marycooch.com" target="_blank">Mary Cooch</a>. 
+</p>
+<p>MooTyper is an activity module, which means that a MooTyper instance is a Moodle activity (inside a course). If you have successfully installed Moodle and MooTyper you may now begin. The module allows:
 <ol>
 <li>Create a typing activity</li>
 <li>Set up the activity as you want (Lesson or Exam mode)</li>
@@ -10,9 +13,6 @@
 <li>View grades and statistics</li>
 <li>Edit, remove, or add new lessons and exercises</li>
 </ol>
-<p>This video shows a quick introduction: http://www.youtube.com/watch?v=Twl-7CGrS0g<br>
-Thanks to <a href="http://www.marycooch.com" target="_blank">Mary Cooch</a>. 
-</p>
 <h3>Lessons and exercises</h3>
 <p>Typing lessons (or categories) and exercises are stored in the Moodle database. This is done when MooTyper is being installed. Exercises are organized in this lessons. We may also call them categories or you can have a lessons called something like "Test 01" ... in fact lesson name can be anything you want. So a lesson contains exercises, and a single exercise is allways a part of one lesson.</p>
 <h3>Creating an activity</h3>
