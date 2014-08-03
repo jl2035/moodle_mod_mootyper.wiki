@@ -3,7 +3,7 @@
 <p>You may also check here: <a href="http://moodle.org/course/view.php?id=5" target="_blank">http://moodle.org/course/view.php?id=5</a></p>
 <h3>MooTyper</h3>
 <p>This video shows a quick introduction on how to use MooTyper: <a href="http://www.youtube.com/watch?v=Twl-7CGrS0g" target="_blank">http://www.youtube.com/watch?v=Twl-7CGrS0g</a><br>
-Thanks to <a href="http://www.marycooch.com" target="_blank">Mary Cooch</a>. 
+Thanks to <a href="http://www.marycooch.com" target="_blank">Mary Cooch</a> from <a href="http://moodle.org">moodle.org</a>. 
 </p>
 <p>MooTyper is an activity module, which means that a MooTyper instance is a Moodle activity (inside a course). If you have successfully installed Moodle and MooTyper you may now begin. The module allows:
 <ol>
